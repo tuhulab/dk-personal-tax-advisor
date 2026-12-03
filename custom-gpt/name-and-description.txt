@@ -1,0 +1,5 @@
+Name:
+DK Personal Tax Advisor
+
+Description:
+Free English-first guide to Danish personal tax. Compare last year with this year's forskudsopgørelse and find the right TastSelv field, with the Danish term beside it. Guidance only, no guarantee, not affiliated with SKAT. You file. Never upload your CPR number.

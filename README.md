@@ -2,7 +2,10 @@
 
 A free, English-first helper for **Danish personal income tax**: checking your *forskudsopgørelse* (preliminary assessment for the coming year) against last year's *årsopgørelse* (annual assessment), recalculating loan interest, updating commuting deductions, and helping you **find the right TastSelv field** — with the Danish term and felt or rubrik number beside the English explanation.
 
-This repository is the portable version (uploads only). It does not log into skat.dk. A separate Grok Bot variant can, if you choose, open TastSelv on skat.dk after you sign in with MitID yourself. That bot is not required to use these files.
+## Ways to use it
+
+- **Grok Bot (ready to use):** [DK Personal Tax Advisor on Grok Bot](https://x.ai/bot/3cVe6tFvCRP3HbhhNio9o). If you choose, it can open TastSelv on skat.dk after you sign in with MitID yourself on its browser screen. It asks for your permission first: no access, read only, or read and change.
+- **Claude skill or ChatGPT Custom GPT (uploads only):** the files in this repository. These never log into skat.dk; you upload your own documents. The skill zip is on the [releases page](https://github.com/tuhulab/dk-personal-tax-advisor/releases).
 
 **You're talking to an AI. This is guidance, not tax advice, and it comes with no guarantee. It is not affiliated with Skattestyrelsen (SKAT). You are responsible for what you file.** See [LICENSE-and-DISCLAIMER.md](LICENSE-and-DISCLAIMER.md). Never upload your CPR number; black out CPR, account, and MitID details on documents first.
 
@@ -19,7 +22,7 @@ This repository is the portable version (uploads only). It does not log into ska
 
 ## Install for Claude (skill)
 
-The skill folder is `claude-skill/dk-personal-tax-advisor/`. A ready-made zip is `dk-personal-tax-advisor-skill.zip`. The zip must unpack to `dk-personal-tax-advisor/SKILL.md` (folder + file), not a pile of loose files.
+The skill folder is `claude-skill/dk-personal-tax-advisor/`. A ready-made zip, `dk-personal-tax-advisor-skill.zip`, is on the [releases page](https://github.com/tuhulab/dk-personal-tax-advisor/releases). The zip must unpack to `dk-personal-tax-advisor/SKILL.md` (folder + file), not a pile of loose files.
 
 ### claude.ai (Skills upload)
 

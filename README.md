@@ -1,6 +1,6 @@
 # 🇩🇰 DK Personal Tax Advisor
 
-**Danish tax, explained in plain English. Free.**
+**Danish tax, assisted by AI, grounded in skat.dk rules. Free.**
 
 <p align="center">
   <a href="https://x.ai/bot/3cVe6tFvCRP3HbhhNio9o">
@@ -10,6 +10,11 @@
 </p>
 
 🔍 Compares last year with this year &nbsp;·&nbsp; 🏠 Recalculates loan interest &nbsp;·&nbsp; 🗣️ Explains every Danish term &nbsp;·&nbsp; ✋ Asks before big changes
+
+**You choose how much access it gets:**
+- 🔒 **Controlled:** you upload the documents; it never logs in
+- 👀 **Read-only:** it reads your TastSelv after you log in with MitID
+- ✍️ **Read and act:** it also fills in changes, and saves only after your "yes"
 
 **Claude or ChatGPT?** Grab the skill zip from [Releases](https://github.com/tuhulab/dk-personal-tax-advisor/releases), or use the files in [`custom-gpt/`](custom-gpt/).
 

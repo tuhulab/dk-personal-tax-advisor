@@ -9,7 +9,8 @@
   <br><b>One click. No install.</b>
 </p>
 
-🔍 Compares last year with this year &nbsp;·&nbsp; 🏠 Recalculates loan interest &nbsp;·&nbsp; 🗣️ Explains every Danish term &nbsp;·&nbsp; ✋ Asks before big changes
+**Covers your life changes:**
+💼 New job or raise &nbsp;·&nbsp; 🏠 New mortgage or remortgage &nbsp;·&nbsp; 🚲 Longer commute &nbsp;·&nbsp; 👨‍👩‍👧 Marriage, kids or parental leave &nbsp;·&nbsp; 🧾 Freelance or board income &nbsp;·&nbsp; 🏦 Pension and aktiesparekonto &nbsp;·&nbsp; 🔨 Home repairs and service deductions &nbsp;·&nbsp; ✈️ Just moved to Denmark
 
 **You choose how much access it gets:**
 - 🔒 **Controlled:** you upload the documents; it never logs in
